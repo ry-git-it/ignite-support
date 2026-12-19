@@ -1,0 +1,11 @@
+/* Shared look for both pages. Follows the reader's light/dark setting. */
+:root { color-scheme: light dark; }
+body {
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  max-width: 680px; margin: 3rem auto; padding: 0 1.25rem;
+}
+h1 { font-size: 2rem; margin-bottom: .25rem; }
+h2 { font-size: 1.25rem; margin-top: 2rem; }
+.sub { color: gray; margin-top: 0; }
+a { color: #0a6cff; }
+footer { margin-top: 3rem; color: gray; font-size: .9rem; }
